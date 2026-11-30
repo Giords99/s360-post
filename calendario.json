@@ -231,8 +231,11 @@
     "data": "2026-11-30",
     "ora": "13:00",
     "cartella": "post/2026-11-30_reel_cl_squad_cost",
-    "stato": "programmato",
-    "nota": "reel approvato dall'utente il 15/11; 18/11 rifatto con chiusura corta (test approvato dall'utente)"
+    "stato": "pubblicato",
+    "nota": "reel approvato dall'utente il 15/11; 18/11 rifatto con chiusura corta (test approvato dall'utente)",
+    "pubblicato_il": "2026-11-30T13:36+01:00",
+    "id_media": "18603260740067749",
+    "link": "https://www.instagram.com/reel/DgXaoSGqYpI/"
   },
   {
     "data": "2026-12-01",
