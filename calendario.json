@@ -252,8 +252,11 @@
     "data": "2026-12-02",
     "ora": "13:00",
     "cartella": "post/2026-12-02_reel_6s_juv",
-    "stato": "programmato",
-    "nota": "reel approvato dall'utente il 15/11"
+    "stato": "pubblicato",
+    "nota": "reel approvato dall'utente il 15/11",
+    "pubblicato_il": "2026-12-02T13:13+01:00",
+    "id_media": "18652188283009162",
+    "link": "https://www.instagram.com/reel/DgchlU0RHLC/"
   },
   {
     "data": "2026-12-03",
