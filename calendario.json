@@ -204,6 +204,16 @@
     "link": "https://www.instagram.com/reel/DgKngMjNNlG/"
   },
   {
+    "data": "2026-11-25",
+    "ora": "17:45",
+    "cartella": "post/2026-11-25_notizia_como_stadio",
+    "stato": "pubblicato",
+    "nota": "Notizia",
+    "pubblicato_il": "2026-11-25T17:45+01:00",
+    "id_media": "18030297707863664",
+    "link": "https://www.instagram.com/p/DgK_ZfxlbMe/"
+  },
+  {
     "data": "2026-11-26",
     "ora": "13:00",
     "cartella": "post/2026-11-20_lente_lec",
@@ -262,12 +272,19 @@
     "data": "2026-12-03",
     "ora": "13:00",
     "cartella": "post/2026-12-03_spiegato_uefa",
-    "stato": "pubblicato",
-    "nota": "approvato dall'utente il 15/11 (versione 2)",
+    "stato": "cancellato dall'utente",
+    "nota": "approvato dall'utente il 15/11 (versione 2) · cancellato dall'utente il 3/12 (ultima slide rovinata da Instagram), ripubblicato il 7/12",
     "pubblicato_il": "2026-12-03T13:21+01:00",
     "id_media": "18139612669669444",
     "link": "https://www.instagram.com/p/DgfHh2dGFnb/",
-    "storia": "in attesa"
+    "storia": "annullata: post cancellato"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "16:30",
+    "cartella": "post/2026-12-07_reel_cl_pfn",
+    "stato": "da approvare",
+    "nota": "reel approvato il 15/11; versione serie (N. 3, prossima classifica) da approvare il 3/12"
   },
   {
     "data": "2026-12-04",
@@ -286,9 +303,9 @@
   {
     "data": "2026-12-07",
     "ora": "13:00",
-    "cartella": "post/2026-12-07_reel_cl_pfn",
+    "cartella": "post/2026-12-03_spiegato_uefa",
     "stato": "programmato",
-    "nota": "reel approvato dall'utente il 15/11"
+    "nota": "ripubblicazione del carosello cancellato il 3/12 (approvato dall'utente il 15/11, versione 2)"
   },
   {
     "data": "2026-12-08",
@@ -506,15 +523,5 @@
     "cartella": "post/2027-01-29_reel_indovina_int",
     "stato": "programmato",
     "nota": "reel approvato dall'utente il 15/11"
-  },
-  {
-    "data": "2026-11-25",
-    "ora": "17:45",
-    "cartella": "post/2026-11-25_notizia_como_stadio",
-    "stato": "pubblicato",
-    "nota": "Notizia",
-    "pubblicato_il": "2026-11-25T17:45+01:00",
-    "id_media": "18030297707863664",
-    "link": "https://www.instagram.com/p/DgK_ZfxlbMe/"
   }
 ]
