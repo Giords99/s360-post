@@ -146,12 +146,68 @@ def attendi_pronto(id_container, nome, tentativi=30):
     raise ErroreS360(f"{nome}: Instagram non ha finito di elaborare in tempo")
 
 
+def scarica(url, tentativi=3):
+    for n in range(tentativi):
+        try:
+            with urllib.request.urlopen(url, timeout=60) as r:
+                return r.read()
+        except Exception as e:  # noqa: BLE001
+            if n == tentativi - 1:
+                raise ErroreS360(f"non riesco a scaricare {url}: {e}")
+            time.sleep(5)
+
+
+def controlla_url(f):
+    """Prima di passare una slide a Instagram: l'indirizzo pubblico deve restituire il file intero,
+    identico a quello nel repository (3/12/2026: una slide uscita tagliata a metà)."""
+    giusto = f.read_bytes()
+    for n in range(4):
+        if scarica(url_pubblico(f)) == giusto:
+            return
+        time.sleep(10)
+    raise ErroreS360(f"{f.name}: l'indirizzo pubblico non restituisce il file intero, non pubblico")
+
+
+def controlla_pubblicato(id_media, slide):
+    """Dopo la pubblicazione: scarica da Instagram ogni slide uscita e la confronta con l'originale.
+    Una slide rovinata (es. metà grigia) ha un'immagine molto diversa: errore e mail all'utente."""
+    try:
+        from PIL import Image
+        import io
+    except ImportError:
+        print("  controllo slide saltato: manca Pillow")
+        return []
+    figli = api("GET", id_media, fields="children{media_url}").get("children", {}).get("data", [])
+    if len(figli) != len(slide):
+        return [f"usciti {len(figli)} contenuti invece di {len(slide)}"]
+    rotte = []
+    for i, (c, f) in enumerate(zip(figli, slide), 1):
+        try:
+            a = Image.open(io.BytesIO(scarica(c["media_url"])))
+            a.load()
+            a = a.convert("L").resize((54, 67))
+            b = Image.open(f).convert("L").resize((54, 67))
+            pa, pb = list(a.tobytes()), list(b.tobytes())
+            diff = sum(abs(x - y) for x, y in zip(pa, pb)) / len(pa)
+            # la metà bassa conta da sola: una slide tagliata è uguale sopra e diversa sotto
+            meta = len(pa) // 2
+            diff_basso = sum(abs(x - y) for x, y in zip(pa[meta:], pb[meta:])) / (len(pa) - meta)
+            if diff > 12 or diff_basso > 18:
+                rotte.append(f"slide {i} ({f.name}) diversa dall'originale (differenza {diff:.0f}, metà bassa {diff_basso:.0f})")
+            else:
+                print(f"  slide {i} uscita correttamente")
+        except Exception as e:  # noqa: BLE001
+            rotte.append(f"slide {i} ({f.name}) non leggibile: {e}")
+    return rotte
+
+
 def prepara_carousel(cartella):
     """Crea su Instagram il carousel (non ancora pubblicato) e restituisce l'ID del container."""
     slide, caption = leggi_post(cartella)
     utente = os.environ["IG_USER_ID"]
     figli = []
     for i, f in enumerate(slide, 1):
+        controlla_url(f)
         r = api("POST", f"{utente}/media", image_url=url_pubblico(f), is_carousel_item="true")
         attendi_pronto(r["id"], f"slide {i}")
         figli.append(r["id"])
@@ -470,6 +526,11 @@ def esegui_calendario():
             v.update(stato="pubblicato", pubblicato_il=dt.datetime.now(ROMA).isoformat(timespec="minutes"),
                      id_media=id_media, link=link)
             print(f"  PUBBLICATO: {link}")
+            if not (cartella_di(v["cartella"]) / "reel.mp4").exists():
+                rotte = controlla_pubblicato(id_media, leggi_post(v["cartella"])[0])
+                if rotte:
+                    v["controllo"] = "SLIDE ROVINATE: " + "; ".join(rotte)
+                    errori.append(f"{v['cartella']}: PUBBLICATO MA CON SLIDE ROVINATE, cancellalo dall'app e avvisa Claude: " + "; ".join(rotte))
             # storia "Nuovo post": non subito. Si lascia il tempo all'utente di condividere il post a mano
             # (storia toccabile); se dopo ATTESA_STORIA non c'è nessuna storia, la pubblica lo script.
             if (cartella_di(v["cartella"]) / "storia.jpg").exists():

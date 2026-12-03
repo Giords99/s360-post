@@ -51,6 +51,9 @@ jobs:
         with:
           python-version: '3.12'
 
+      - name: Pillow (controllo delle slide pubblicate)
+        run: pip install --quiet pillow
+
       - name: Prova a secco (non pubblica)
         if: github.event_name == 'workflow_dispatch' && inputs.azione == 'Prova a secco (non pubblica)'
         run: python pubblica.py --prova "$CARTELLA_PROVA"
