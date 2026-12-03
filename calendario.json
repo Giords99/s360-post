@@ -283,8 +283,10 @@
     "data": "2026-12-03",
     "ora": "15:30",
     "cartella": "post/2026-12-07_reel_cl_pfn",
-    "stato": "programmato",
-    "nota": "reel approvato il 15/11; versione serie (N. 3) approvata dall'utente il 3/12"
+    "stato": "pubblicato",
+    "nota": "reel approvato il 15/11; versione serie (N. 3) approvata dall'utente il 3/12",
+    "pubblicato_il": "2026-12-03T15:34+01:00",
+    "link": "https://www.instagram.com/reel/DgfWiF-pA1G/"
   },
   {
     "data": "2026-12-04",
