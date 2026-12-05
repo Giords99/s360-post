@@ -292,8 +292,11 @@
     "data": "2026-12-05",
     "ora": "13:00",
     "cartella": "post/2026-12-04_reel_derby_laz_ata",
-    "stato": "programmato",
-    "nota": "Derby dei conti, nuovo formato approvato dall'utente il 18/11 (Lazio-Atalanta domenica 6/12); spostato dal 4/12 al 5/12 perché il 4/12 GitHub non ha avviato nessun controllo programmato"
+    "stato": "pubblicato",
+    "nota": "Derby dei conti, nuovo formato approvato dall'utente il 18/11 (Lazio-Atalanta domenica 6/12); spostato dal 4/12 al 5/12 perché il 4/12 GitHub non ha avviato nessun controllo programmato",
+    "pubblicato_il": "2026-12-05T13:04+01:00",
+    "id_media": "18141425458629099",
+    "link": "https://www.instagram.com/reel/DgkO-6WRcXb/"
   },
   {
     "data": "2026-12-04",
