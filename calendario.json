@@ -344,8 +344,11 @@
     "data": "2026-12-07",
     "ora": "13:00",
     "cartella": "post/2026-12-14_reel_cl_pn",
-    "stato": "programmato",
-    "nota": "reel approvato dall'utente il 15/11; spostato dal 14/12 al 07/12 (resoconto del 5/12, ok dell'utente)"
+    "stato": "pubblicato",
+    "nota": "reel approvato dall'utente il 15/11; spostato dal 14/12 al 07/12 (resoconto del 5/12, ok dell'utente)",
+    "pubblicato_il": "2026-12-07T13:04+01:00",
+    "id_media": "18081070952451520",
+    "link": "https://www.instagram.com/reel/DgpYkoXvjfe/"
   },
   {
     "data": "2026-12-08",
