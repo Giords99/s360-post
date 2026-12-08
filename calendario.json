@@ -289,6 +289,13 @@
     "link": "https://www.instagram.com/reel/DgfWiF-pA1G/"
   },
   {
+    "data": "2026-12-04",
+    "ora": "13:00",
+    "cartella": "post/2026-12-04_reel_indovina_nap",
+    "stato": "annullato",
+    "nota": "18/11: spostato a febbraio (19/2) per far posto al Derby dei conti Lazio-Atalanta"
+  },
+  {
     "data": "2026-12-05",
     "ora": "13:00",
     "cartella": "post/2026-12-04_reel_derby_laz_ata",
@@ -297,48 +304,6 @@
     "pubblicato_il": "2026-12-05T13:04+01:00",
     "id_media": "18141425458629099",
     "link": "https://www.instagram.com/reel/DgkO-6WRcXb/"
-  },
-  {
-    "data": "2026-12-04",
-    "ora": "13:00",
-    "cartella": "post/2026-12-04_reel_indovina_nap",
-    "stato": "annullato",
-    "nota": "18/11: spostato a febbraio (19/2) per far posto al Derby dei conti Lazio-Atalanta"
-  },
-  {
-    "data": "2026-12-10",
-    "ora": "13:00",
-    "cartella": "post/2026-12-03_spiegato_uefa",
-    "stato": "programmato",
-    "nota": "ripubblicazione del carosello cancellato il 3/12 (approvato dall'utente il 15/11, versione 2); spostato dal 07/12 al 10/12 (resoconto del 5/12, ok dell'utente)"
-  },
-  {
-    "data": "2026-12-15",
-    "ora": "13:00",
-    "cartella": "post/2026-12-08_classifica_pfn",
-    "stato": "programmato",
-    "nota": "approvato dall'utente il 15/11 (versione 2); spostato dal 08/12 al 15/12 (resoconto del 5/12, ok dell'utente)"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "13:00",
-    "cartella": "post/2026-12-09_reel_spiegato_ammortamento",
-    "stato": "programmato",
-    "nota": "approvato dall'utente il 15/11 (versione 2)"
-  },
-  {
-    "data": "2027-01-14",
-    "ora": "13:00",
-    "cartella": "post/2026-12-10_lente_juv",
-    "stato": "programmato",
-    "nota": "approvato dall'utente il 15/11 (versione 2); spostato dal 10/12 al 14/01 (resoconto del 5/12, ok dell'utente)"
-  },
-  {
-    "data": "2026-12-11",
-    "ora": "13:00",
-    "cartella": "post/2026-12-11_reel_indovina_juv",
-    "stato": "programmato",
-    "nota": "reel approvato dall'utente il 15/11"
   },
   {
     "data": "2026-12-07",
@@ -358,11 +323,53 @@
     "nota": "approvato dall'utente il 15/11 (versione 2); spostato dal 15/12 al 08/12 (resoconto del 5/12, ok dell'utente)"
   },
   {
+    "data": "2026-12-09",
+    "ora": "13:00",
+    "cartella": "post/2026-12-09_reel_spiegato_ammortamento",
+    "stato": "programmato",
+    "nota": "approvato dall'utente il 15/11 (versione 2)"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "13:00",
+    "cartella": "post/2026-12-03_spiegato_uefa",
+    "stato": "programmato",
+    "nota": "ripubblicazione del carosello cancellato il 3/12 (approvato dall'utente il 15/11, versione 2); spostato dal 07/12 al 10/12 (resoconto del 5/12, ok dell'utente)"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "13:00",
+    "cartella": "post/2026-12-11_reel_indovina_juv",
+    "stato": "programmato",
+    "nota": "reel approvato dall'utente il 15/11"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "13:00",
+    "cartella": "post/2026-12-21_reel_cl_ricavi",
+    "stato": "programmato",
+    "nota": "reel approvato dall'utente il 15/11; spostato dal 21/12 al 14/12 (resoconto del 5/12, ok dell'utente)"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "13:00",
+    "cartella": "post/2026-12-08_classifica_pfn",
+    "stato": "programmato",
+    "nota": "approvato dall'utente il 15/11 (versione 2); spostato dal 08/12 al 15/12 (resoconto del 5/12, ok dell'utente)"
+  },
+  {
     "data": "2026-12-16",
     "ora": "13:00",
     "cartella": "post/2026-12-16_reel_6s_mil",
+    "stato": "riserva",
+    "nota": "reel approvato dall'utente il 15/11 · 8/12: tolto dal calendario, il mercoledì va a La corsa (decisione dell'utente); resta pronto come riserva"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "13:00",
+    "cartella": "post/2026-12-16_reel_corsa_rosa",
     "stato": "programmato",
-    "nota": "reel approvato dall'utente il 15/11"
+    "nota": "La corsa (formato approvato dall'utente l'8/12, N. 1 rivista dall'utente); ogni mercoledì"
   },
   {
     "data": "2026-12-17",
@@ -379,11 +386,11 @@
     "nota": "reel approvato dall'utente il 15/11"
   },
   {
-    "data": "2026-12-14",
+    "data": "2026-12-21",
     "ora": "13:00",
-    "cartella": "post/2026-12-21_reel_cl_ricavi",
+    "cartella": "post/2026-12-28_reel_cl_crescita",
     "stato": "programmato",
-    "nota": "reel approvato dall'utente il 15/11; spostato dal 21/12 al 14/12 (resoconto del 5/12, ok dell'utente)"
+    "nota": "reel approvato dall'utente il 15/11; spostato dal 28/12 al 21/12 (resoconto del 5/12, ok dell'utente)"
   },
   {
     "data": "2026-12-22",
@@ -396,15 +403,15 @@
     "data": "2026-12-23",
     "ora": "13:00",
     "cartella": "post/2026-12-23_reel_spiegato_pn",
-    "stato": "programmato",
-    "nota": "reel approvato dall'utente il 15/11"
+    "stato": "riserva",
+    "nota": "reel approvato dall'utente il 15/11 · 8/12: tolto dal calendario, il mercoledì va a La corsa (decisione dell'utente); resta pronto come riserva"
   },
   {
-    "data": "2026-12-21",
+    "data": "2026-12-23",
     "ora": "13:00",
-    "cartella": "post/2026-12-28_reel_cl_crescita",
+    "cartella": "post/2026-12-23_reel_corsa_personale",
     "stato": "programmato",
-    "nota": "reel approvato dall'utente il 15/11; spostato dal 28/12 al 21/12 (resoconto del 5/12, ok dell'utente)"
+    "nota": "La corsa (formato approvato dall'utente l'8/12, N. 1 rivista dall'utente); ogni mercoledì"
   },
   {
     "data": "2026-12-24",
@@ -412,13 +419,6 @@
     "cartella": "post/2026-12-29_classifica_crescita",
     "stato": "programmato",
     "nota": "approvato dall'utente il 15/11 (versione 2); spostato dal 29/12 al 24/12 (resoconto del 5/12, ok dell'utente)"
-  },
-  {
-    "data": "2026-12-30",
-    "ora": "13:00",
-    "cartella": "post/2026-12-30_presentazione_2027",
-    "stato": "programmato",
-    "nota": "approvato dall'utente il 15/11 (versione 2)"
   },
   {
     "data": "2026-12-28",
@@ -435,25 +435,18 @@
     "nota": "approvato dall'utente il 15/11 (versione 2); spostato dal 05/01 al 29/12 (resoconto del 5/12, ok dell'utente)"
   },
   {
-    "data": "2027-01-06",
+    "data": "2026-12-30",
     "ora": "13:00",
-    "cartella": "post/2027-01-06_reel_6s_rom",
+    "cartella": "post/2026-12-30_reel_corsa_utile",
     "stato": "programmato",
-    "nota": "reel approvato dall'utente il 15/11"
+    "nota": "La corsa (formato approvato dall'utente l'8/12, N. 1 rivista dall'utente); ogni mercoledì"
   },
   {
-    "data": "2027-01-07",
+    "data": "2026-12-31",
     "ora": "13:00",
-    "cartella": "post/2027-01-07_lente_mil",
+    "cartella": "post/2026-12-30_presentazione_2027",
     "stato": "programmato",
-    "nota": "approvato dall'utente il 15/11 (versione 2)"
-  },
-  {
-    "data": "2027-01-08",
-    "ora": "13:00",
-    "cartella": "post/2027-01-08_reel_indovina_fio",
-    "stato": "programmato",
-    "nota": "reel approvato dall'utente il 15/11"
+    "nota": "approvato dall'utente il 15/11 (versione 2) · spostato dal 30/12 al 31/12 per lasciare il mercoledì a La corsa (8/12)"
   },
   {
     "data": "2027-01-04",
@@ -470,16 +463,30 @@
     "nota": "approvato dall'utente il 15/11 (versione 2); spostato dal 12/01 al 05/01 (resoconto del 5/12, ok dell'utente)"
   },
   {
-    "data": "2027-01-13",
+    "data": "2027-01-06",
     "ora": "13:00",
-    "cartella": "post/2027-01-13_reel_spiegato_personale",
-    "stato": "programmato",
-    "nota": "reel approvato dall'utente il 15/11"
+    "cartella": "post/2027-01-06_reel_6s_rom",
+    "stato": "riserva",
+    "nota": "reel approvato dall'utente il 15/11 · 8/12: tolto dal calendario, il mercoledì va a La corsa (decisione dell'utente); resta pronto come riserva"
   },
   {
-    "data": "2027-01-15",
+    "data": "2027-01-06",
     "ora": "13:00",
-    "cartella": "post/2027-01-15_reel_indovina_mil",
+    "cartella": "post/2027-01-06_reel_corsa_ricavi",
+    "stato": "programmato",
+    "nota": "La corsa (formato approvato dall'utente l'8/12, N. 1 rivista dall'utente); ogni mercoledì"
+  },
+  {
+    "data": "2027-01-07",
+    "ora": "13:00",
+    "cartella": "post/2027-01-07_lente_mil",
+    "stato": "programmato",
+    "nota": "approvato dall'utente il 15/11 (versione 2)"
+  },
+  {
+    "data": "2027-01-08",
+    "ora": "13:00",
+    "cartella": "post/2027-01-08_reel_indovina_fio",
     "stato": "programmato",
     "nota": "reel approvato dall'utente il 15/11"
   },
@@ -498,11 +505,46 @@
     "nota": "approvato dall'utente il 15/11 (versione 2); spostato dal 19/01 al 12/01 (resoconto del 5/12, ok dell'utente)"
   },
   {
+    "data": "2027-01-13",
+    "ora": "13:00",
+    "cartella": "post/2027-01-13_reel_spiegato_personale",
+    "stato": "riserva",
+    "nota": "reel approvato dall'utente il 15/11 · 8/12: tolto dal calendario, il mercoledì va a La corsa (decisione dell'utente); resta pronto come riserva"
+  },
+  {
+    "data": "2027-01-13",
+    "ora": "13:00",
+    "cartella": "post/2027-01-13_reel_corsa_stipendi_ricavi",
+    "stato": "programmato",
+    "nota": "La corsa (formato approvato dall'utente l'8/12, N. 1 rivista dall'utente); ogni mercoledì"
+  },
+  {
+    "data": "2027-01-14",
+    "ora": "13:00",
+    "cartella": "post/2026-12-10_lente_juv",
+    "stato": "programmato",
+    "nota": "approvato dall'utente il 15/11 (versione 2); spostato dal 10/12 al 14/01 (resoconto del 5/12, ok dell'utente)"
+  },
+  {
+    "data": "2027-01-15",
+    "ora": "13:00",
+    "cartella": "post/2027-01-15_reel_indovina_mil",
+    "stato": "programmato",
+    "nota": "reel approvato dall'utente il 15/11"
+  },
+  {
     "data": "2027-01-20",
     "ora": "13:00",
     "cartella": "post/2027-01-20_reel_6s_nap",
+    "stato": "riserva",
+    "nota": "reel approvato dall'utente il 15/11 · 8/12: tolto dal calendario, il mercoledì va a La corsa (decisione dell'utente); resta pronto come riserva"
+  },
+  {
+    "data": "2027-01-20",
+    "ora": "13:00",
+    "cartella": "post/2027-01-20_reel_corsa_plusvalenze",
     "stato": "programmato",
-    "nota": "reel approvato dall'utente il 15/11"
+    "nota": "La corsa (formato approvato dall'utente l'8/12, N. 1 rivista dall'utente); ogni mercoledì"
   },
   {
     "data": "2027-01-21",
@@ -517,6 +559,13 @@
     "cartella": "post/2027-01-22_reel_indovina_lec",
     "stato": "programmato",
     "nota": "reel approvato dall'utente il 15/11"
+  },
+  {
+    "data": "2027-01-27",
+    "ora": "13:00",
+    "cartella": "post/2027-01-27_reel_corsa_patrimonio",
+    "stato": "programmato",
+    "nota": "La corsa (formato approvato dall'utente l'8/12, N. 1 rivista dall'utente); ogni mercoledì"
   },
   {
     "data": "2027-01-28",
