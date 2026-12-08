@@ -533,6 +533,13 @@
     "nota": "reel approvato dall'utente il 15/11"
   },
   {
+    "data": "2027-01-18",
+    "ora": "13:00",
+    "cartella": "post/2027-01-18_reel_cl_riempimento",
+    "stato": "programmato",
+    "nota": "reel classifica (serie numerata), preparato l'8/12 su richiesta dell'utente"
+  },
+  {
     "data": "2027-01-20",
     "ora": "13:00",
     "cartella": "post/2027-01-20_reel_6s_nap",
@@ -559,6 +566,13 @@
     "cartella": "post/2027-01-22_reel_indovina_lec",
     "stato": "programmato",
     "nota": "reel approvato dall'utente il 15/11"
+  },
+  {
+    "data": "2027-01-25",
+    "ora": "13:00",
+    "cartella": "post/2027-01-25_reel_cl_mercato",
+    "stato": "programmato",
+    "nota": "reel classifica (serie numerata), preparato l'8/12 su richiesta dell'utente"
   },
   {
     "data": "2027-01-27",
