@@ -4,6 +4,8 @@ In testa c'è la Juventus: a fine stagione deve agli altri club 119 milioni in p
 
 Quando un club compra un giocatore spesso non paga tutto subito, ma a rate in più anni; lo stesso vale quando vende. I debiti verso altri club sono le rate ancora da pagare, i crediti quelle ancora da ricevere. In classifica c'è la differenza tra le due.
 
+Un esempio: nell'estate 2024 la Juventus ha comprato Koopmeiners dall'Atalanta per 51,3 milioni, da pagare in quattro anni. Le rate non ancora pagate sono un debito per la Juventus e un credito per l'Atalanta: è uno dei motivi per cui le due squadre stanno ai due capi opposti della classifica.
+
 In classifica ci sono i club della Serie A di quest'anno, con l'ultimo bilancio disponibile (2024/25). Sassuolo e Frosinone quella stagione erano in Serie B. Il bilancio del Sassuolo, chiuso a dicembre 2025, copre metà anno in B e metà in A.
 
 La tua squadra dov'è?
