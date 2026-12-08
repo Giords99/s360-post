@@ -319,8 +319,12 @@
     "data": "2026-12-08",
     "ora": "13:00",
     "cartella": "post/2026-12-15_classifica_pn",
-    "stato": "programmato",
-    "nota": "approvato dall'utente il 15/11 (versione 2); spostato dal 15/12 al 08/12 (resoconto del 5/12, ok dell'utente)"
+    "stato": "pubblicato",
+    "nota": "approvato dall'utente il 15/11 (versione 2); spostato dal 15/12 al 08/12 (resoconto del 5/12, ok dell'utente)",
+    "pubblicato_il": "2026-12-08T13:03+01:00",
+    "id_media": "17884034673632398",
+    "link": "https://www.instagram.com/p/Dgr9cwWIFIa/",
+    "storia": "in attesa"
   },
   {
     "data": "2026-12-09",
