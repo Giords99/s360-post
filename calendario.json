@@ -337,6 +337,13 @@
     "link": "https://www.instagram.com/reel/DguiLBqt5m-/"
   },
   {
+    "data": "2026-12-09",
+    "ora": "17:30",
+    "cartella": "post/2026-12-16_reel_corsa_rosa",
+    "stato": "programmato",
+    "nota": "La corsa (formato approvato dall'utente l'8/12, N. 1 rivista dall'utente); ogni mercoledì · 9/12: anticipata di una settimana (da 2026-12-16 a 2026-12-09), richiesta dell'utente"
+  },
+  {
     "data": "2026-12-10",
     "ora": "13:00",
     "cartella": "post/2026-12-03_spiegato_uefa",
@@ -374,9 +381,9 @@
   {
     "data": "2026-12-16",
     "ora": "13:00",
-    "cartella": "post/2026-12-16_reel_corsa_rosa",
+    "cartella": "post/2026-12-23_reel_corsa_personale",
     "stato": "programmato",
-    "nota": "La corsa (formato approvato dall'utente l'8/12, N. 1 rivista dall'utente); ogni mercoledì"
+    "nota": "La corsa (formato approvato dall'utente l'8/12, N. 1 rivista dall'utente); ogni mercoledì · 9/12: anticipata di una settimana (da 2026-12-23 a 2026-12-16), richiesta dell'utente"
   },
   {
     "data": "2026-12-17",
@@ -416,9 +423,9 @@
   {
     "data": "2026-12-23",
     "ora": "13:00",
-    "cartella": "post/2026-12-23_reel_corsa_personale",
+    "cartella": "post/2026-12-30_reel_corsa_utile",
     "stato": "programmato",
-    "nota": "La corsa (formato approvato dall'utente l'8/12, N. 1 rivista dall'utente); ogni mercoledì"
+    "nota": "La corsa (formato approvato dall'utente l'8/12, N. 1 rivista dall'utente); ogni mercoledì · 9/12: anticipata di una settimana (da 2026-12-30 a 2026-12-23), richiesta dell'utente"
   },
   {
     "data": "2026-12-24",
@@ -444,9 +451,9 @@
   {
     "data": "2026-12-30",
     "ora": "13:00",
-    "cartella": "post/2026-12-30_reel_corsa_utile",
+    "cartella": "post/2027-01-06_reel_corsa_ricavi",
     "stato": "programmato",
-    "nota": "La corsa (formato approvato dall'utente l'8/12, N. 1 rivista dall'utente); ogni mercoledì"
+    "nota": "La corsa (formato approvato dall'utente l'8/12, N. 1 rivista dall'utente); ogni mercoledì · 9/12: anticipata di una settimana (da 2027-01-06 a 2026-12-30), richiesta dell'utente"
   },
   {
     "data": "2026-12-31",
@@ -479,9 +486,9 @@
   {
     "data": "2027-01-06",
     "ora": "13:00",
-    "cartella": "post/2027-01-06_reel_corsa_ricavi",
+    "cartella": "post/2027-01-13_reel_corsa_stipendi_ricavi",
     "stato": "programmato",
-    "nota": "La corsa (formato approvato dall'utente l'8/12, N. 1 rivista dall'utente); ogni mercoledì"
+    "nota": "La corsa (formato approvato dall'utente l'8/12, N. 1 rivista dall'utente); ogni mercoledì · 9/12: anticipata di una settimana (da 2027-01-13 a 2027-01-06), richiesta dell'utente"
   },
   {
     "data": "2027-01-07",
@@ -521,9 +528,9 @@
   {
     "data": "2027-01-13",
     "ora": "13:00",
-    "cartella": "post/2027-01-13_reel_corsa_stipendi_ricavi",
+    "cartella": "post/2027-01-20_reel_corsa_plusvalenze",
     "stato": "programmato",
-    "nota": "La corsa (formato approvato dall'utente l'8/12, N. 1 rivista dall'utente); ogni mercoledì"
+    "nota": "La corsa (formato approvato dall'utente l'8/12, N. 1 rivista dall'utente); ogni mercoledì · 9/12: anticipata di una settimana (da 2027-01-20 a 2027-01-13), richiesta dell'utente"
   },
   {
     "data": "2027-01-14",
@@ -556,9 +563,9 @@
   {
     "data": "2027-01-20",
     "ora": "13:00",
-    "cartella": "post/2027-01-20_reel_corsa_plusvalenze",
+    "cartella": "post/2027-01-27_reel_corsa_patrimonio",
     "stato": "programmato",
-    "nota": "La corsa (formato approvato dall'utente l'8/12, N. 1 rivista dall'utente); ogni mercoledì"
+    "nota": "La corsa (formato approvato dall'utente l'8/12, N. 1 rivista dall'utente); ogni mercoledì · 9/12: anticipata di una settimana (da 2027-01-27 a 2027-01-20), richiesta dell'utente"
   },
   {
     "data": "2027-01-21",
@@ -580,13 +587,6 @@
     "cartella": "post/2027-01-25_reel_cl_mercato",
     "stato": "programmato",
     "nota": "reel classifica (serie numerata), preparato l'8/12 su richiesta dell'utente"
-  },
-  {
-    "data": "2027-01-27",
-    "ora": "13:00",
-    "cartella": "post/2027-01-27_reel_corsa_patrimonio",
-    "stato": "programmato",
-    "nota": "La corsa (formato approvato dall'utente l'8/12, N. 1 rivista dall'utente); ogni mercoledì"
   },
   {
     "data": "2027-01-28",
