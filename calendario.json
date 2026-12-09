@@ -340,8 +340,11 @@
     "data": "2026-12-09",
     "ora": "17:30",
     "cartella": "post/2026-12-16_reel_corsa_rosa",
-    "stato": "programmato",
-    "nota": "La corsa (formato approvato dall'utente l'8/12, N. 1 rivista dall'utente); ogni mercoledì · 9/12: anticipata di una settimana (da 2026-12-16 a 2026-12-09), richiesta dell'utente"
+    "stato": "pubblicato",
+    "nota": "La corsa (formato approvato dall'utente l'8/12, N. 1 rivista dall'utente); ogni mercoledì · 9/12: anticipata di una settimana (da 2026-12-16 a 2026-12-09), richiesta dell'utente",
+    "pubblicato_il": "2026-12-09T17:34+01:00",
+    "id_media": "18117158285135307",
+    "link": "https://www.instagram.com/reel/DgvBFanihsK/"
   },
   {
     "data": "2026-12-10",
