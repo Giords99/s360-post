@@ -330,8 +330,11 @@
     "data": "2026-12-09",
     "ora": "13:00",
     "cartella": "post/2026-12-09_reel_spiegato_ammortamento",
-    "stato": "programmato",
-    "nota": "approvato dall'utente il 15/11 (versione 2)"
+    "stato": "pubblicato",
+    "nota": "approvato dall'utente il 15/11 (versione 2)",
+    "pubblicato_il": "2026-12-09T13:04+01:00",
+    "id_media": "17875333026642449",
+    "link": "https://www.instagram.com/reel/DguiLBqt5m-/"
   },
   {
     "data": "2026-12-10",
