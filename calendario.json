@@ -350,8 +350,12 @@
     "data": "2026-12-10",
     "ora": "13:00",
     "cartella": "post/2026-12-03_spiegato_uefa",
-    "stato": "programmato",
-    "nota": "ripubblicazione del carosello cancellato il 3/12 (approvato dall'utente il 15/11, versione 2); spostato dal 07/12 al 10/12 (resoconto del 5/12, ok dell'utente)"
+    "stato": "pubblicato",
+    "nota": "ripubblicazione del carosello cancellato il 3/12 (approvato dall'utente il 15/11, versione 2); spostato dal 07/12 al 10/12 (resoconto del 5/12, ok dell'utente)",
+    "pubblicato_il": "2026-12-10T13:04+01:00",
+    "id_media": "17881503300651241",
+    "link": "https://www.instagram.com/p/DgxHIa0jijI/",
+    "storia": "in attesa"
   },
   {
     "data": "2026-12-11",
