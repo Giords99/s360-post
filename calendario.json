@@ -361,8 +361,12 @@
     "data": "2026-12-11",
     "ora": "13:00",
     "cartella": "post/2026-12-11_reel_indovina_juv",
-    "stato": "programmato",
-    "nota": "reel approvato dall'utente il 15/11"
+    "stato": "pubblicato",
+    "nota": "reel approvato dall'utente il 15/11",
+    "pubblicato_il": "2026-12-11T13:04+01:00",
+    "id_media": "17942977728399642",
+    "link": "https://www.instagram.com/reel/DgzrwwXwKGS/",
+    "risposta": "in attesa"
   },
   {
     "data": "2026-12-14",
