@@ -407,8 +407,15 @@
     "data": "2026-12-18",
     "ora": "13:00",
     "cartella": "post/2026-12-18_reel_indovina_rom",
+    "stato": "riserva",
+    "nota": "reel approvato dall'utente il 15/11; in riserva dal 12/12: al suo posto La giornata nei conti (Indovina rende poco)"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "13:00",
+    "cartella": "post/2026-12-18_reel_giornata_16",
     "stato": "programmato",
-    "nota": "reel approvato dall'utente il 15/11"
+    "nota": "La giornata nei conti, 16ª giornata (cassa), approvato dall'utente il 12/12"
   },
   {
     "data": "2026-12-21",
