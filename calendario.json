@@ -519,8 +519,15 @@
     "data": "2027-01-08",
     "ora": "13:00",
     "cartella": "post/2027-01-08_reel_indovina_fio",
+    "stato": "riserva",
+    "nota": "reel approvato dall'utente il 15/11; in riserva dal 12/12: il venerdì esce La giornata nei conti"
+  },
+  {
+    "data": "2027-01-08",
+    "ora": "13:00",
+    "cartella": "post/2027-01-08_reel_giornata_19",
     "stato": "programmato",
-    "nota": "reel approvato dall'utente il 15/11"
+    "nota": "La giornata nei conti, 19ª giornata (ricavi), approvato dall'utente il 12/12"
   },
   {
     "data": "2027-01-11",
@@ -561,8 +568,15 @@
     "data": "2027-01-15",
     "ora": "13:00",
     "cartella": "post/2027-01-15_reel_indovina_mil",
+    "stato": "riserva",
+    "nota": "reel approvato dall'utente il 15/11; in riserva dal 12/12: il venerdì esce La giornata nei conti"
+  },
+  {
+    "data": "2027-01-15",
+    "ora": "13:00",
+    "cartella": "post/2027-01-15_reel_giornata_20",
     "stato": "programmato",
-    "nota": "reel approvato dall'utente il 15/11"
+    "nota": "La giornata nei conti, 20ª giornata (costo del personale), approvato dall'utente il 12/12"
   },
   {
     "data": "2027-01-18",
@@ -596,8 +610,15 @@
     "data": "2027-01-22",
     "ora": "13:00",
     "cartella": "post/2027-01-22_reel_indovina_lec",
+    "stato": "riserva",
+    "nota": "reel approvato dall'utente il 15/11; in riserva dal 12/12: il venerdì esce La giornata nei conti"
+  },
+  {
+    "data": "2027-01-22",
+    "ora": "13:00",
+    "cartella": "post/2027-01-22_reel_giornata_21",
     "stato": "programmato",
-    "nota": "reel approvato dall'utente il 15/11"
+    "nota": "La giornata nei conti, 21ª giornata (utile o perdita), approvato dall'utente il 12/12"
   },
   {
     "data": "2027-01-25",
@@ -617,7 +638,14 @@
     "data": "2027-01-29",
     "ora": "13:00",
     "cartella": "post/2027-01-29_reel_indovina_int",
+    "stato": "riserva",
+    "nota": "reel approvato dall'utente il 15/11; in riserva dal 12/12: il venerdì esce La giornata nei conti"
+  },
+  {
+    "data": "2027-01-29",
+    "ora": "13:00",
+    "cartella": "post/2027-01-29_reel_giornata_22",
     "stato": "programmato",
-    "nota": "reel approvato dall'utente il 15/11"
+    "nota": "La giornata nei conti, 22ª giornata (valore della rosa), approvato dall'utente il 12/12"
   }
 ]
