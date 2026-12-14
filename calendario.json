@@ -374,8 +374,11 @@
     "data": "2026-12-14",
     "ora": "13:00",
     "cartella": "post/2026-12-21_reel_cl_ricavi",
-    "stato": "programmato",
-    "nota": "reel approvato dall'utente il 15/11; spostato dal 21/12 al 14/12 (resoconto del 5/12, ok dell'utente)"
+    "stato": "pubblicato",
+    "nota": "reel approvato dall'utente il 15/11; spostato dal 21/12 al 14/12 (resoconto del 5/12, ok dell'utente)",
+    "pubblicato_il": "2026-12-14T13:04+01:00",
+    "id_media": "18125897885471740",
+    "link": "https://www.instagram.com/reel/Dg7aKwbh68-/"
   },
   {
     "data": "2026-12-15",
