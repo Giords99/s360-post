@@ -384,8 +384,12 @@
     "data": "2026-12-15",
     "ora": "13:00",
     "cartella": "post/2026-12-08_classifica_pfn",
-    "stato": "programmato",
-    "nota": "approvato dall'utente il 15/11 (versione 2); spostato dal 08/12 al 15/12 (resoconto del 5/12, ok dell'utente)"
+    "stato": "pubblicato",
+    "nota": "approvato dall'utente il 15/11 (versione 2); spostato dal 08/12 al 15/12 (resoconto del 5/12, ok dell'utente)",
+    "pubblicato_il": "2026-12-15T13:04+01:00",
+    "id_media": "18360882949175517",
+    "link": "https://www.instagram.com/p/Dg9_DKal4JV/",
+    "storia": "in attesa"
   },
   {
     "data": "2026-12-16",
