@@ -412,8 +412,12 @@
     "data": "2026-12-17",
     "ora": "13:00",
     "cartella": "post/2026-12-17_spiegato_pn_negativo",
-    "stato": "programmato",
-    "nota": "approvato dall'utente il 15/11 (versione 2)"
+    "stato": "pubblicato",
+    "nota": "approvato dall'utente il 15/11 (versione 2)",
+    "pubblicato_il": "2026-12-17T13:03+01:00",
+    "id_media": "18152057707587325",
+    "link": "https://www.instagram.com/p/DhDImURnns3/",
+    "storia": "in attesa"
   },
   {
     "data": "2026-12-18",
