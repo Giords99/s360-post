@@ -430,8 +430,11 @@
     "data": "2026-12-18",
     "ora": "13:00",
     "cartella": "post/2026-12-18_reel_giornata_16",
-    "stato": "programmato",
-    "nota": "La giornata nei conti, 16ª giornata (cassa), approvato dall'utente il 12/12"
+    "stato": "pubblicato",
+    "nota": "La giornata nei conti, 16ª giornata (cassa), approvato dall'utente il 12/12",
+    "pubblicato_il": "2026-12-18T13:04+01:00",
+    "id_media": "17959395243341414",
+    "link": "https://www.instagram.com/reel/DhFtVRKhfSr/"
   },
   {
     "data": "2026-12-21",
