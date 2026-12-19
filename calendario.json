@@ -459,17 +459,17 @@
   },
   {
     "data": "2026-12-23",
-    "ora": "13:00",
+    "ora": "17:30",
     "cartella": "post/2026-12-30_reel_corsa_utile",
     "stato": "programmato",
-    "nota": "La corsa (formato approvato dall'utente l'8/12, N. 1 rivista dall'utente); ogni mercoledì · 9/12: anticipata di una settimana (da 2026-12-30 a 2026-12-23), richiesta dell'utente"
+    "nota": "La corsa (formato approvato dall'utente l'8/12, N. 1 rivista dall'utente); ogni mercoledì · 9/12: anticipata di una settimana (da 2026-12-30 a 2026-12-23), richiesta dell'utente · 19/12: ora 13:00 → 17:30 (alle 13:00 la n.2 ha reso -32% a 2 giorni), ok dell'utente"
   },
   {
     "data": "2026-12-24",
     "ora": "13:00",
     "cartella": "post/2026-12-29_classifica_crescita",
-    "stato": "programmato",
-    "nota": "approvato dall'utente il 15/11 (versione 2); spostato dal 29/12 al 24/12 (resoconto del 5/12, ok dell'utente)"
+    "stato": "riserva",
+    "nota": "approvato dall'utente il 15/11 (versione 2); spostato dal 29/12 al 24/12 (resoconto del 5/12, ok dell'utente) · 19/12: in riserva (caroselli ~8 persone, vigilia, ripete il reel N.6), ok dell'utente"
   },
   {
     "data": "2026-12-28",
