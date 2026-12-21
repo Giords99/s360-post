@@ -440,8 +440,11 @@
     "data": "2026-12-21",
     "ora": "13:00",
     "cartella": "post/2026-12-28_reel_cl_crescita",
-    "stato": "programmato",
-    "nota": "reel approvato dall'utente il 15/11; spostato dal 28/12 al 21/12 (resoconto del 5/12, ok dell'utente)"
+    "stato": "pubblicato",
+    "nota": "reel approvato dall'utente il 15/11; spostato dal 28/12 al 21/12 (resoconto del 5/12, ok dell'utente)",
+    "pubblicato_il": "2026-12-21T13:04+01:00",
+    "id_media": "17971831971232900",
+    "link": "https://www.instagram.com/reel/DhNbuofOb9e/"
   },
   {
     "data": "2026-12-22",
