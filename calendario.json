@@ -468,8 +468,11 @@
     "data": "2026-12-23",
     "ora": "17:30",
     "cartella": "post/2026-12-30_reel_corsa_utile",
-    "stato": "programmato",
-    "nota": "La corsa (formato approvato dall'utente l'8/12, N. 1 rivista dall'utente); ogni mercoledì · 9/12: anticipata di una settimana (da 2026-12-30 a 2026-12-23), richiesta dell'utente · 19/12: ora 13:00 → 17:30 (alle 13:00 la n.2 ha reso -32% a 2 giorni), ok dell'utente"
+    "stato": "pubblicato",
+    "nota": "La corsa (formato approvato dall'utente l'8/12, N. 1 rivista dall'utente); ogni mercoledì · 9/12: anticipata di una settimana (da 2026-12-30 a 2026-12-23), richiesta dell'utente · 19/12: ora 13:00 → 17:30 (alle 13:00 la n.2 ha reso -32% a 2 giorni), ok dell'utente",
+    "pubblicato_il": "2026-12-23T17:35+01:00",
+    "id_media": "18079884398785713",
+    "link": "https://www.instagram.com/reel/DhTERfMBqnN/"
   },
   {
     "data": "2026-12-24",
