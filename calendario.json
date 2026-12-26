@@ -664,6 +664,13 @@
     "nota": "reel classifica (serie numerata), preparato l'8/12 su richiesta dell'utente"
   },
   {
+    "data": "2027-01-26",
+    "ora": "13:00",
+    "cartella": "post/2027-01-26_reel_inpremier_personale",
+    "stato": "programmato",
+    "nota": "confronto Serie A / Premier (scalata), costo del personale, approvato dall'utente il 26/12"
+  },
+  {
     "data": "2027-01-28",
     "ora": "13:00",
     "cartella": "post/2027-01-28_lente_ata",
