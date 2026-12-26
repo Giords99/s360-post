@@ -498,9 +498,9 @@
   {
     "data": "2026-12-30",
     "ora": "17:30",
-    "cartella": "post/2027-01-06_reel_corsa_ricavi",
+    "cartella": "post/2027-01-27_reel_corsa_patrimonio",
     "stato": "programmato",
-    "nota": "La corsa (formato approvato dall'utente l'8/12, N. 1 rivista dall'utente); ogni mercoledì · 9/12: anticipata di una settimana (da 2027-01-06 a 2026-12-30), richiesta dell'utente · 26/12: ora 13:00 → 17:30 (regola del 19/12: n.3 alle 17:30 +18% sulla n.2), ok dell'utente"
+    "nota": "La corsa (formato approvato dall'utente l'8/12, N. 1 rivista dall'utente); ogni mercoledì · 9/12: anticipata di una settimana (da 2027-01-06 a 2026-12-30), richiesta dell'utente · 26/12: ora 13:00 → 17:30 (regola del 19/12: n.3 alle 17:30 +18% sulla n.2), ok dell'utente · 26/12: scambiata con la corsa patrimonio del 27/1 (diventa N.4; ricavi era l'hook più debole e la N.6 aveva già la crescita dei ricavi), reel rigenerato con la stessa musica, ok dell'utente"
   },
   {
     "data": "2026-12-31",
@@ -624,9 +624,9 @@
   {
     "data": "2027-01-20",
     "ora": "13:00",
-    "cartella": "post/2027-01-27_reel_corsa_patrimonio",
+    "cartella": "post/2027-01-06_reel_corsa_ricavi",
     "stato": "programmato",
-    "nota": "La corsa (formato approvato dall'utente l'8/12, N. 1 rivista dall'utente); ogni mercoledì · 9/12: anticipata di una settimana (da 2027-01-27 a 2027-01-20), richiesta dell'utente"
+    "nota": "La corsa (formato approvato dall'utente l'8/12, N. 1 rivista dall'utente); ogni mercoledì · 9/12: anticipata di una settimana (da 2027-01-27 a 2027-01-20), richiesta dell'utente · 26/12: scambiata con la corsa patrimonio del 30/12 (diventa N.7), reel rigenerato con la stessa musica, ok dell'utente"
   },
   {
     "data": "2027-01-21",
