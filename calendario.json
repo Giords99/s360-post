@@ -532,10 +532,10 @@
   },
   {
     "data": "2027-01-06",
-    "ora": "13:00",
+    "ora": "17:30",
     "cartella": "post/2027-01-13_reel_corsa_stipendi_ricavi",
     "stato": "programmato",
-    "nota": "La corsa (formato approvato dall'utente l'8/12, N. 1 rivista dall'utente); ogni mercoledì · 9/12: anticipata di una settimana (da 2027-01-13 a 2027-01-06), richiesta dell'utente"
+    "nota": "La corsa (formato approvato dall'utente l'8/12, N. 1 rivista dall'utente); ogni mercoledì · 9/12: anticipata di una settimana (da 2027-01-13 a 2027-01-06), richiesta dell'utente · 26/12: ora 13:00 → 17:30 (regola del 19/12), ok dell'utente"
   },
   {
     "data": "2027-01-07",
@@ -581,10 +581,10 @@
   },
   {
     "data": "2027-01-13",
-    "ora": "13:00",
+    "ora": "17:30",
     "cartella": "post/2027-01-20_reel_corsa_plusvalenze",
     "stato": "programmato",
-    "nota": "La corsa (formato approvato dall'utente l'8/12, N. 1 rivista dall'utente); ogni mercoledì · 9/12: anticipata di una settimana (da 2027-01-20 a 2027-01-13), richiesta dell'utente"
+    "nota": "La corsa (formato approvato dall'utente l'8/12, N. 1 rivista dall'utente); ogni mercoledì · 9/12: anticipata di una settimana (da 2027-01-20 a 2027-01-13), richiesta dell'utente · 26/12: ora 13:00 → 17:30 (regola del 19/12), ok dell'utente"
   },
   {
     "data": "2027-01-14",
@@ -623,10 +623,10 @@
   },
   {
     "data": "2027-01-20",
-    "ora": "13:00",
+    "ora": "17:30",
     "cartella": "post/2027-01-06_reel_corsa_ricavi",
     "stato": "programmato",
-    "nota": "La corsa (formato approvato dall'utente l'8/12, N. 1 rivista dall'utente); ogni mercoledì · 9/12: anticipata di una settimana (da 2027-01-27 a 2027-01-20), richiesta dell'utente · 26/12: scambiata con la corsa patrimonio del 30/12 (diventa N.7), reel rigenerato con la stessa musica, ok dell'utente"
+    "nota": "La corsa (formato approvato dall'utente l'8/12, N. 1 rivista dall'utente); ogni mercoledì · 9/12: anticipata di una settimana (da 2027-01-27 a 2027-01-20), richiesta dell'utente · 26/12: scambiata con la corsa patrimonio del 30/12 (diventa N.7), reel rigenerato con la stessa musica, ok dell'utente · 26/12: ora 13:00 → 17:30 (regola del 19/12), ok dell'utente"
   },
   {
     "data": "2027-01-21",
