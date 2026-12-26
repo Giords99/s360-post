@@ -492,15 +492,15 @@
     "data": "2026-12-29",
     "ora": "13:00",
     "cartella": "post/2027-01-05_classifica_sponsor",
-    "stato": "programmato",
-    "nota": "approvato dall'utente il 15/11 (versione 2); spostato dal 05/01 al 29/12 (resoconto del 5/12, ok dell'utente)"
+    "stato": "riserva",
+    "nota": "approvato dall'utente il 15/11 (versione 2); spostato dal 05/01 al 29/12 (resoconto del 5/12, ok dell'utente) · 26/12: in riserva (caroselli ~10 persone, feste, ripete il reel N.7), ok dell'utente"
   },
   {
     "data": "2026-12-30",
-    "ora": "13:00",
+    "ora": "17:30",
     "cartella": "post/2027-01-06_reel_corsa_ricavi",
     "stato": "programmato",
-    "nota": "La corsa (formato approvato dall'utente l'8/12, N. 1 rivista dall'utente); ogni mercoledì · 9/12: anticipata di una settimana (da 2027-01-06 a 2026-12-30), richiesta dell'utente"
+    "nota": "La corsa (formato approvato dall'utente l'8/12, N. 1 rivista dall'utente); ogni mercoledì · 9/12: anticipata di una settimana (da 2027-01-06 a 2026-12-30), richiesta dell'utente · 26/12: ora 13:00 → 17:30 (regola del 19/12: n.3 alle 17:30 +18% sulla n.2), ok dell'utente"
   },
   {
     "data": "2026-12-31",
