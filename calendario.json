@@ -615,6 +615,13 @@
     "nota": "reel classifica (serie numerata), preparato l'8/12 su richiesta dell'utente"
   },
   {
+    "data": "2027-01-19",
+    "ora": "13:00",
+    "cartella": "post/2027-01-19_reel_inpremier_stadio",
+    "stato": "programmato",
+    "nota": "confronto Serie A / Premier (scalata), ricavi da stadio, approvato dall'utente il 26/12"
+  },
+  {
     "data": "2027-01-20",
     "ora": "13:00",
     "cartella": "post/2027-01-20_reel_6s_nap",
