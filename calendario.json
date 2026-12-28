@@ -485,8 +485,11 @@
     "data": "2026-12-28",
     "ora": "13:00",
     "cartella": "post/2027-01-04_reel_cl_sponsor",
-    "stato": "programmato",
-    "nota": "reel approvato dall'utente il 15/11; spostato dal 04/01 al 28/12 (resoconto del 5/12, ok dell'utente)"
+    "stato": "pubblicato",
+    "nota": "reel approvato dall'utente il 15/11; spostato dal 04/01 al 28/12 (resoconto del 5/12, ok dell'utente)",
+    "pubblicato_il": "2026-12-28T13:04+01:00",
+    "id_media": "18043438766906795",
+    "link": "https://www.instagram.com/reel/DhfdSQMqjJH/"
   },
   {
     "data": "2026-12-29",
